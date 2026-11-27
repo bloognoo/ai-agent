@@ -38,3 +38,24 @@ def run_python_file(
 
     except Exception as e:
         return f"Error: executing Python file: {e}"
+
+schema_run_python_file = {
+    "type": "function",
+    "function": {
+        "name": "run_python_file",
+        "description": "Run a python file",
+        "parameters": {
+            "type": "object",
+            "properties": {
+                "file": {
+                    "type": "string",
+                    "description": "Path to the python file to run,  relative to the working directory (default is the working directory itself)",
+                },
+                "args": {
+                    "list": "string",
+                    "description": "The content to write to the file",
+                },
+            },
+        },
+    },
+}

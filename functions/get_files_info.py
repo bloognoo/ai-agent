@@ -26,7 +26,7 @@ schema_get_files_info = {
         "parameters": {
             "type": "object",
             "properties": {
-                "directory": {
+                "file": {
                     "type": "string",
                     "description": "Directory path to list files from, relative to the working directory (default is the working directory itself)",
                 },
